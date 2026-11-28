@@ -1,5 +1,9 @@
 # Paper Operators
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/Alexsun1one/paper-operators/version.svg)](https://yarkr.com/arks/alexsun1one/paper-operators)
+<!-- yarkr:badges:end -->
+
 > Turn essays, books, stories, and systems into clear tactile visual cards, with a small paper operator physically performing the idea.
 
 [中文](README.zh.md)
@@ -396,6 +400,38 @@ paper-operators/
 ```
 
 The outer repository is for people reading the project and for portable agent instructions. The inner `paper-operators/` directory is the ready-to-install Codex Skill.
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/alexsun1one/paper-operators) as the ark [alexsun1one/paper-operators](https://yarkr.com/arks/alexsun1one/paper-operators), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync alexsun1one/paper-operators
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:alexsun1one/paper-operators/paper-operators
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add alexsun1one/paper-operators
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/alexsun1one/paper-operators`.
+<!-- yarkr:install:end -->
 
 ## License
 
